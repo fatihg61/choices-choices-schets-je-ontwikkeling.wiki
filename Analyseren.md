@@ -2,7 +2,7 @@
 
 In het spinnenwebdiagram heb ik mijn voortgang weergegeven aan de hand van de checkpoint's. Het kan ook gezien worden als een weergave van de kennis en vaardigheden die ik heb opgedaan op bepaalde principes, en waar ik mezelf nog in wil verbeteren vanaf 30 oktober.
 
-Je kunt zien dat ik bijvoorbeeld beter moet worden met methodisch handelen. Ik zal mijn bewijsmateriaal duidelijker moeten maken. Ik heb soms moeite om bewijsmateriaal op een goede manier te laten zien.
+Je kunt zien dat ik bijvoorbeeld beter moet worden met methodisch handelen met namen met Weegt belangen van de eindgebruiker en de eisen en wensen van een opdrachtgever af bij het realiseren van een oplossing voor een opdrachtgever. Het is me opgevallen dat ik meer de switch moeten leren werken met CSS om onafhankelijk te worden van sommige JS interacties. Bijvoorbeeld ik heb sinds kort geleerd dat je door middel van een checkbox hack een button kan aanmaken die werkt zonder JS. Dit kan weer helpen met browser die geen JS hebben zoals oude end users. 
 
 ![MicrosoftTeams-image (6)](https://github.com/fatihg61/choices-choices-schets-je-ontwikkeling/assets/112856020/9006d8b2-cadd-477b-b8eb-654a00098d8e)
 
