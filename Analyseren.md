@@ -4,8 +4,7 @@ In het spinnenwebdiagram heb ik mijn voortgang weergegeven aan de hand van de ch
 
 Je kunt zien dat ik bijvoorbeeld beter moet worden met methodisch handelen. Ik zal mijn bewijsmateriaal duidelijker moeten maken. Ik heb soms moeite om bewijsmateriaal op een goede manier te laten zien.
 
-
-![276884467-257f913a-3396-4a1f-b461-1b8fb9f95913](https://github.com/fatihg61/choices-choices-schets-je-ontwikkeling/assets/112856020/0b011bd6-6bbd-4170-b3d1-d3d32f6f7d9d)
+![MicrosoftTeams-image (6)](https://github.com/fatihg61/choices-choices-schets-je-ontwikkeling/assets/112856020/9006d8b2-cadd-477b-b8eb-654a00098d8e)
 
 # Fatih over een jaar
 Deze tekening laat zien dat ik over een jaar nog steeds met front-end werk bezig ben. Daarnaast heb ik de ambitie om fit te worden en om verder te werken aan React.
