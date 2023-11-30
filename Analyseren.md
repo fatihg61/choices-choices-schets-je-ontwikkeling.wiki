@@ -1,6 +1,10 @@
 # Analyseren spinnenweb
 
-In het spinnenweb heb ik mijn voortgang weergegeven in termen van de checkpoint's. Het kan ook gezien worden als een weergaven van de kennis en vaardigheden op bepaalde principes, en waar ik mezelf nog in wil verbeteren vanaf 30 oktober. Je kan zien dat ik bijvoorbeeld beter moet worden met Methodisch handelen. Ik zal eigenlijk beter moeten worden in mijn bewijsmateriaal duidelijk maken heb soms moeite in bewijsmateriaal op een goeie manier laten zien.
+In het spinnenwebdiagram heb ik mijn voortgang weergegeven aan de hand van de checkpoint's. Het kan ook gezien worden als een weergave van de kennis en vaardigheden die ik heb opgedaan op bepaalde principes, en waar ik mezelf nog in wil verbeteren vanaf 30 oktober.
+
+Je kunt zien dat ik bijvoorbeeld beter moet worden met methodisch handelen. Ik zal mijn bewijsmateriaal duidelijker moeten maken. Ik heb soms moeite om bewijsmateriaal op een goede manier te laten zien.
+
+
 ![276884467-257f913a-3396-4a1f-b461-1b8fb9f95913](https://github.com/fatihg61/choices-choices-schets-je-ontwikkeling/assets/112856020/0b011bd6-6bbd-4170-b3d1-d3d32f6f7d9d)
 
 # Fatih over een jaar
